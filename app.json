@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "MeteoPlus",
+    "slug": "meteoplus",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#0f0f1a",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.meteoplus.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "MeteoPlus potrzebuje lokalizacji, aby pobrać dane pogodowe dla Twojego regionu."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0f0f1a"
+      },
+      "package": "com.meteoplus.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "MeteoPlus potrzebuje lokalizacji, aby pobrać dane pogodowe dla Twojego regionu."
+        }
+      ],
+      "expo-asset",
+      "expo-font",
+      "expo-sqlite"
+    ]
+  }
+}

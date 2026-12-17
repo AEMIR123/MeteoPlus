@@ -1,0 +1,8 @@
+node_modules/
+.expo/
+dist/
+.idea/
+*.iml
+.DS_Store
+emulator-*.log
+emulator*.png
